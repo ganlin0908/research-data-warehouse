@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+<key id="name" for="node" attr.name="name" attr.type="string"/>
+<key id="label" for="node" attr.name="label" attr.type="string"/>
+<key id="author" for="node" attr.name="author" attr.type="string"/>
+<key id="year" for="node" attr.name="year" attr.type="string"/>
+<key id="title" for="node" attr.name="title" attr.type="string"/>
+<key id="so" for="node" attr.name="so" attr.type="string"/>
+<key id="vol" for="node" attr.name="vol" attr.type="string"/>
+<key id="page" for="node" attr.name="pg" attr.type="string"/>
+<key id="ut" for="node" attr.name="ut" attr.type="string"/>
+<key id="freq" for="node" attr.name="freq" attr.type="integer"/>
+<key id="centrality" for="node" attr.name="centrality" attr.type="double"/>
+<key id="weight" for="edge" attr.name="weight" attr.type="float"/>
+<key id="slice" for="edge" attr.name="slice" attr.type="integer"/>
+<key id="year" for="edge" attr.name="year" attr.type="string"/>
+<graph edgedefault="undirected">
+<node id="0">
+  <data key="name">陈超美</data>
+  <data key="label">陈超美</data>
+  <data key="author">陈超美</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="1">
+  <data key="name">刘则渊</data>
+  <data key="label">刘则渊</data>
+  <data key="author">刘则渊</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="2">
+  <data key="name">胡志刚</data>
+  <data key="label">胡志刚</data>
+  <data key="author">胡志刚</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="3">
+  <data key="name">陈悦</data>
+  <data key="label">陈悦</data>
+  <data key="author">陈悦</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<node id="4">
+  <data key="name">王贤文</data>
+  <data key="label">王贤文</data>
+  <data key="author">王贤文</data>
+  <data key="year">2015</data>
+  <data key="title">...</data>
+  <data key="so">SO</data>
+  <data key="vol">0</data>
+  <data key="page">0</data>
+  <data key="ut"></data>
+  <data key="freq">1</data>
+</node>
+<edge source="0" target="1">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="0" target="2">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="0" target="3">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="0" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="1" target="2">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="1" target="3">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="1" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="2" target="3">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="2" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+<edge source="3" target="4">
+  <data key="weight">1.0</data>
+  <data key="slice">2</data>
+  <data key="year">2015</data>
+</edge>
+</graph>
+</graphml>
